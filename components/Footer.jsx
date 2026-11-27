@@ -2,6 +2,7 @@
 
 import { Phone, Mail, MapPin, Shield, BadgeCheck } from "lucide-react";
 import Image from "next/image";
+import UcSigill from "@/components/UcSigill";
 
 export default function Footer() {
   return (
@@ -34,6 +35,12 @@ export default function Footer() {
               <div style={{ padding: "6px 12px", background: "rgba(255,255,255,0.08)", borderRadius: 6, fontSize: 12, display: "flex", alignItems: "center", gap: 6, color: "rgba(255,255,255,0.85)" }}>
                 <BadgeCheck size={13} /> RUT-avdrag
               </div>
+            </div>
+            <div style={{ marginTop: 24 }}>
+              <UcSigill product="lsa" fontcolor="w" height={52} />
+              <p style={{ fontSize: 13, lineHeight: 1.6, marginTop: 10, maxWidth: 300 }}>
+                Timeout Service AB har tilldelats UC Guld 2026, högsta kreditvärdighet enligt UC.
+              </p>
             </div>
           </div>
 

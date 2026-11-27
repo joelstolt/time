@@ -6,6 +6,7 @@ export const metadata = {
 };
 
 import TrustBar from "@/components/TrustBar";
+import UcGuld from "@/components/UcGuld";
 import Services from "@/components/Services";
 import BusinessServices from "@/components/BusinessServices";
 import WhyUs from "@/components/WhyUs";
@@ -22,6 +23,7 @@ export default function Home() {
       <Header />
       <Hero />
       <TrustBar />
+      <UcGuld />
       <Services />
       <BusinessServices />
       <WhyUs />

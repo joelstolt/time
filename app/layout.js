@@ -106,6 +106,7 @@ export default function RootLayout({ children }) {
       "Badrumsstädning",
     ],
     priceRange: "$$",
+    award: "UC Guld 2026, högsta kreditvärdighet enligt UC",
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
