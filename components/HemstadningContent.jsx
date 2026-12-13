@@ -452,6 +452,12 @@ export default function HemstadningContent() {
               <Phone size={16} /> Ring 08-37 71 76
             </a>
           </div>
+          <p style={{ fontSize: 14, color: "rgba(255,255,255,0.8)", marginTop: 24 }}>
+            Bor du i södra Stockholm? Läs mer om vår{" "}
+            <a href="/stadfirma-hagersten" style={{ color: "white", fontWeight: 600, textDecoration: "underline" }}>
+              städfirma i Hägersten
+            </a>.
+          </p>
         </div>
       </section>
     </>

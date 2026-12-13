@@ -7,11 +7,11 @@ export const metadata = {
   title: "Städfirma Hägersten | Hemstädning, flyttstädning, fönsterputs",
   alternates: { canonical: "/stadfirma-hagersten" },
   description:
-    "Städfirma i Hägersten med 35 års erfarenhet och kontor på Terrängvägen. Hemstädning, flyttstädning, fönsterputs och kontorsstädning i Hägersten, Västertorp, Fruängen, Aspudden och Midsommarkransen. RUT-avdrag och nöjd-kund-garanti.",
+    "Lokal städfirma i Hägersten med 35 års erfarenhet och kontor på Terrängvägen 43. Hemstädning från 800 kr/mån, flyttstädning från 2 400 kr och fönsterputs från 450 kr efter RUT-avdrag. 5,0 i betyg och nöjd-kund-garanti.",
   openGraph: {
     title: "Städfirma Hägersten | Timeout Service",
     description:
-      "Lokal städfirma i Hägersten sedan 35 år. Hemstädning, flyttstädning, fönsterputs och kontorsstädning med fast pris och RUT-avdrag.",
+      "Lokal städfirma i Hägersten med kontor på Terrängvägen 43. Hemstädning från 800 kr/mån, flyttstädning från 2 400 kr och fönsterputs från 450 kr efter RUT-avdrag.",
     images: ["/images/staff-kitchen.jpg"],
     type: "website",
   },

@@ -96,7 +96,7 @@ export default function AboutSection() {
               Vi utför våra tjänster i rätt tid, på rätt sätt och enligt överenskomna villkor
             </h2>
             <p style={{ fontSize: 16, color: "var(--color-body)", lineHeight: 1.7, marginBottom: 16 }}>
-              Timeout Service AB är ett familjeägt företag. Vi har kompetensen samt de rätta resurserna och metoderna för att utföra alla typer av fönsterputs- samt professionella städtjänster för både privatpersoner samt små och stora företag.
+              Timeout Service AB är ett familjeägt företag med kontor på Terrängvägen 43 i Hägersten. Vi utgår härifrån för uppdrag i hela Hägersten med omnejd samt Storstockholm och utför alla typer av fönsterputs- och städtjänster för både privatpersoner och företag.
             </p>
             <p style={{ fontSize: 16, color: "var(--color-body)", lineHeight: 1.7, marginBottom: 28 }}>
               Vi hjälper till med bl.a. flyttstädning, visningsstädning, storstädning, byggstädning, fönsterputs osv.
@@ -112,9 +112,14 @@ export default function AboutSection() {
               ))}
             </div>
 
-            <a href="/om-oss" className="btn-primary" style={{ padding: "14px 28px", fontSize: 15 }}>
-              Läs mer om oss
-            </a>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 12, alignItems: "center" }}>
+              <a href="/om-oss" className="btn-primary" style={{ padding: "14px 28px", fontSize: 15 }}>
+                Läs mer om oss
+              </a>
+              <a href="/stadfirma-hagersten" className="btn-secondary" style={{ padding: "14px 24px", fontSize: 15 }}>
+                Städfirma i Hägersten
+              </a>
+            </div>
           </motion.div>
         </div>
       </div>

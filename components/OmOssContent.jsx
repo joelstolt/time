@@ -61,8 +61,14 @@ export default function OmOssContent() {
               <p style={{ fontSize: 16, color: "var(--color-body)", lineHeight: 1.7, marginBottom: 16 }}>
                 Vi har 35 års erfarenhet i bagaget, vilket tillåter oss att erbjuda er resultat med högsta kvalitet. Inget uppdrag är för stort eller för litet för oss.
               </p>
-              <p style={{ fontSize: 16, color: "var(--color-body)", lineHeight: 1.7 }}>
+              <p style={{ fontSize: 16, color: "var(--color-body)", lineHeight: 1.7, marginBottom: 16 }}>
                 Vi ger våra kunder den bästa tänkbara service och utför uppdragen enligt era önskemål.
+              </p>
+              <p style={{ fontSize: 16, color: "var(--color-body)", lineHeight: 1.7 }}>
+                Vårt kontor ligger på Terrängvägen 43 i Hägersten och vi tar uppdrag i hela Storstockholm.{" "}
+                <a href="/stadfirma-hagersten" style={{ color: "var(--color-primary)", fontWeight: 600, textDecoration: "underline" }}>
+                  Läs mer om vår städfirma i Hägersten
+                </a>.
               </p>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.1 }}>

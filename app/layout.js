@@ -75,8 +75,9 @@ export default function RootLayout({ children }) {
     "@id": "https://www.timeoutservice.se",
     name: "Timeout Service AB",
     description:
-      "Professionell städfirma i Stockholm med 35 års erfarenhet. Hemstädning, flyttstädning, fönsterputs och företagsstädning.",
+      "Professionell städfirma i Hägersten och Stockholm med 35 års erfarenhet. Hemstädning, flyttstädning, fönsterputs och företagsstädning.",
     url: "https://www.timeoutservice.se",
+    sameAs: ["https://www.google.com/maps?cid=9531984670541881831"],
     telephone: "08-37 71 76",
     email: "info@timeoutservice.se",
     address: {
@@ -91,10 +92,20 @@ export default function RootLayout({ children }) {
       latitude: 59.2965,
       longitude: 17.9827,
     },
-    areaServed: {
-      "@type": "City",
-      name: "Stockholm",
-    },
+    areaServed: [
+      { "@type": "Place", name: "Hägersten" },
+      { "@type": "Place", name: "Västertorp" },
+      { "@type": "Place", name: "Fruängen" },
+      { "@type": "Place", name: "Aspudden" },
+      { "@type": "Place", name: "Midsommarkransen" },
+      { "@type": "Place", name: "Hägerstensåsen" },
+      { "@type": "Place", name: "Mälarhöjden" },
+      { "@type": "Place", name: "Axelsberg" },
+      { "@type": "Place", name: "Örnsberg" },
+      { "@type": "Place", name: "Liljeholmen" },
+      { "@type": "Place", name: "Telefonplan" },
+      { "@type": "City", name: "Stockholm" },
+    ],
     serviceType: [
       "Hemstädning",
       "Flyttstädning",
@@ -116,7 +127,7 @@ export default function RootLayout({ children }) {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "5",
-      reviewCount: "35",
+      reviewCount: "41",
     },
   };
 

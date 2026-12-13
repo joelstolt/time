@@ -73,7 +73,7 @@ const faqs = [
   { q: "Hur betalar jag?", a: "Vi skickar faktura via e-post (kostnadsfritt). Det går även bra att betala med Swish. Betalningsvillkoren är 10 dagar. Vi administrerar ditt RUT-avdrag utan extra kostnad." },
 ];
 
-const omraden = "Hägersten, Skärholmen, Älvsjö, Årsta, Enskede, Enskede Gård, Johanneshov, Fasta, Bagarmossen, Bandhagen, Skarpnäck, Skönda och hela Storstockholm";
+const omraden = "Skärholmen, Älvsjö, Årsta, Enskede, Enskede Gård, Johanneshov, Farsta, Bagarmossen, Bandhagen, Skarpnäck, Sköndal och hela Storstockholm";
 
 /* ──────────────────────── HELPERS ──────────────────────── */
 
@@ -138,7 +138,14 @@ export default function FonsterputsContent() {
                 Vi ger finare utsikter till över 550 kunder varje år! Fast pris från 450 kr efter RUT-avdrag för lägenhet och från 50 kr per fönster för villa, så du vet vad det kostar innan vi kommer.
               </p>
               <p style={{ fontSize: 15, color: "var(--color-muted)", lineHeight: 1.6, marginBottom: 32 }}>
-                Vi utför fönsterputs i {omraden}.
+                Vi utför fönsterputs i{" "}
+                <a href="/stadfirma-hagersten" style={{ color: "var(--color-primary)", fontWeight: 600, textDecoration: "underline" }}>
+                  Hägersten
+                </a>
+                , {omraden}. Se även vår lokala sida för{" "}
+                <a href="/stadfirma-hagersten" style={{ color: "var(--color-primary)", fontWeight: 600, textDecoration: "underline" }}>
+                  städfirma i Hägersten
+                </a>.
               </p>
               <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
                 <a href="/boka" className="btn-primary">Boka fönsterputs</a>

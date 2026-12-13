@@ -184,7 +184,13 @@ export default function KontaktContent() {
                   </a>
 
                   <div style={{ display: "flex", alignItems: "flex-start", gap: 12, fontSize: 15, color: "rgba(255,255,255,0.9)" }}>
-                    <MapPin size={18} style={{ flexShrink: 0, marginTop: 2 }} /> Terrängvägen 43, 129 48 Hägersten
+                    <MapPin size={18} style={{ flexShrink: 0, marginTop: 2 }} />
+                    <div>
+                      <div>Terrängvägen 43, 129 48 Hägersten</div>
+                      <a href="/stadfirma-hagersten" style={{ fontSize: 13, color: "rgba(255,255,255,0.85)", textDecoration: "underline", display: "inline-block", marginTop: 4 }}>
+                        Lokal städfirma i Hägersten
+                      </a>
+                    </div>
                   </div>
 
                   <div style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 15, color: "rgba(255,255,255,0.9)" }}>
